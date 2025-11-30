@@ -1,0 +1,5 @@
+{
+  "name": "Aegis",
+  "description": "Enterprise dashboard for managing, auditing, and analyzing secure screen recordings across domestic operating systems.",
+  "requestFramePermissions": []
+}
